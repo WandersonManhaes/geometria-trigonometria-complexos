@@ -17,7 +17,7 @@ Curso em 19 aulas: 13 de Geometria Plana, 3 de Trigonometria e 3 de Números Com
 | 9 | [Pontos notáveis de um triângulo](aula-09-pontos-notaveis) | disponível |
 | 10 | [Semelhança de triângulos](aula-10-semelhanca-triangulos) | disponível |
 | 11 | [Consequências da semelhança de triângulos](aula-11-consequencias-semelhanca) | disponível |
-| 12 | Introdução ao conceito de área | prevista para 02/01/2027, 12h |
+| 12 | [Introdução ao conceito de área](aula-12-area) | disponível |
 | 13 | Polígonos regulares | prevista para 02/01/2027, 18h |
 
 ## Parte 2 – Trigonometria

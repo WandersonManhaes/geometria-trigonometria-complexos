@@ -277,4 +277,4 @@ Seja $`x`$ a altura. No primeiro ponto, o triângulo é retângulo isósceles, e
 
 [`aula11.py`](aula11.py) confere as contas dos exemplos e das questões e gera as figuras desta aula.
 
-[Aula 10](../aula-10-semelhanca-triangulos) | [Início](../README.md)
+[Aula 10](../aula-10-semelhanca-triangulos) | [Início](../README.md) | [Aula 12](../aula-12-area)
